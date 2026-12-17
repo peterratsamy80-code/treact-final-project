@@ -1691,3 +1691,62 @@ MOBILE RESPONSIVENESS ↓
     padding: 64px 16px;
   }
 }
+
+@media (max-width: 1024px) {
+  .header__description,
+  .header__img--wrapper {
+    width: 100%;
+    max-width: 512px;
+    margin: 0 auto;
+  }
+
+  .header__description {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  header h1 {
+    font-size: 30px;
+  }
+
+  .header__description--para {
+    margin: 20px 0;
+  }
+
+  .header__customers--title,
+  .header__img--wrapper {
+    margin-top: 48px;
+  }
+
+  .header__customers {
+    padding-right: 0;
+  }
+
+  .header__email {
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .header__email {
+    height: auto;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .header__email--input {
+    position: static;
+    padding: 16px 0 16px 32px;
+    line-height: 1.5;
+  }
+
+  .header__email--btn {
+    width: 100%;
+    height: auto;
+    margin: 16px 0 0;
+    padding: 16px 0;
+    line-height: 1.5;
+  }
+}
